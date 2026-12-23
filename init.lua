@@ -16,6 +16,9 @@ end
 
 prefix('tab', 'client.tab.previous')
 prefix('w', 'session.switch')
+prefix('a', 'client.sidebar.activity.toggle')
+prefix('s', 'client.sidebar.activity.by_session')
+prefix('p', 'client.sidebar.activity.by_priority')
 prefix('shift+\\', 'pane.split.right') -- |
 prefix('-', 'pane.split.down')
 prefix('shift+,', 'client.tab.move.backward')
@@ -28,7 +31,6 @@ end
 -- Common tmux defaults that are still available under the custom prefix.
 prefix('c', 'client.tab.new')
 prefix('n', 'client.tab.next')
-prefix('p', 'client.tab.previous')
 prefix(',', 'client.tab.rename')
 prefix('z', 'pane.zoom')
 for i=1,9 do prefix(tostring(i), 'client.tab.goto', {index=i}) end
